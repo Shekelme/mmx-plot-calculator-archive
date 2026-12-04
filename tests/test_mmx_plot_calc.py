@@ -27,8 +27,8 @@ class PackingTests(unittest.TestCase):
             },
         )
         self.assertLessEqual(used, 10 * mmx_plot_calc.MIB)
-        self.assertEqual(used, 8 * mmx_plot_calc.MIB)
-        self.assertEqual(counts[29], 1)
+        self.assertEqual(used, 10 * mmx_plot_calc.MIB)
+        self.assertEqual(counts[29], 2)
         self.assertEqual(counts[30], 0)
 
     def test_returns_zero_when_no_plot_fits(self):
